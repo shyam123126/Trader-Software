@@ -1,0 +1,56 @@
+# Roadmap
+- [x] Remove the draft toggle and place Save draft immediately left of Create deal in the bottom controls.
+- [x] Save partial deals as drafts, reopen and resume them, enforce complete confirmation; an empty draft saves and posts no ledger entries (rollback-only database check).
+- [x] Remove mandatory party categories across party entry, lists, filters, reports and deal/payment saves; verified category-free draft saving in the app and rollback-only payment regression checks.
+- [x] Restore the preview if the unfinished changes left genuine compilation errors
+- [x] Connect adjustments to deal, party and ledger screens
+- [x] Open payment details from Payments; support safe allocation edits and documents
+- [x] Add sample-data generation and sample-only removal controls to Settings
+- [x] Finish printable deal statements and verify document uploads
+- [x] Finish Tally ledger mapping, voucher statuses and synchronization history without claiming live connectivity
+- [x] Finish remaining actions in Payments, Ledgers, Master Accounts and Settings
+- [x] Verify the Dashboard date-filter and transporter-dues fixes
+- [x] Save the accounting scenario test script (db/tests/scenario.sql)
+- [x] Truck window: let the user pick the freight charge unit (quintal or metric ton) per truck
+- [x] Edit purchase and sale rates directly on the deal's Supplier and Buyer tabs
+- [x] Base editable freight quantity on unloaded weight and show the agreed freight price in truck details
+- [x] Add Seller/Buyer/Us responsibility to freight and transport expenses with the confirmed balance treatment
+- [x] Repair the truck window after the freight quantity field was removed
+- [x] Restore starting records after the latest remix
+- [x] Direct settlements between parties (database, form, lists, ledgers, Master Accounts)
+- [x] Between parties rows in the deal's receivables and payables
+- [ ] Confirm on screen that truck freight follows the unloaded weight entered in the Buyer tab — waits for an authorized signed-in preview session
+- [x] Optional parameters per commodity (Settings) with agreed and actual values on the seller and buyer sides of a deal
+- [x] Add and remove expense categories in Settings
+- [x] Payment window: "Other party (paid directly)" mode that settles through another party without cash or bank
+- [x] Show allocations for both parties' deals and transporter trucks in other-party payments
+- [x] Save multi-deal settlements atomically and include them in truck and deal dues
+- [x] Verify allocation handlers, cancellation, ledger balance, atomic rollback and dual-role transporters
+- [ ] Click through other-party payment allocations in the signed-in preview — waits for an authorized session (temporary test-account creation was declined)
+- [x] Clicking a listed deal expands minimal product, rate, total, date and counterpart information (handler-tested; signed-in visual check waits for authorization)
+- [ ] Commodity measuring units in Settings, including pieces, bags and litres
+- [ ] Unit-aware purchase/sale quantities and pricing without treating counts or volume as kilograms
+- [ ] Expanded parameter-unit suggestions with custom units
+- [ ] Verify unit conversion and non-weight deal accounting
+- [ ] Automatically default purchase and sale price units from the commodity, including cloth priced per metre
+- [ ] Broad unit choices including length, area, volume and custom commodity/parameter units
+- [ ] Show the selected product unit consistently in quantities, prices, Dashboard, reports and exports
+- [ ] Build the new platform on top of the imported ledger — waits on the user's description
+- [x] Apply approved deal form, payment form, truck entry, filter arrangement, dashboard and global payment changes (30 tests pass; signed-in layout checks pass)
+- [x] Reorganise the Deal Ledger area into Ledger, Activity and Documents tabs
+- [x] Deals with several commodities: own quantity, unit, rates, GST % and HSN per commodity; mixed loads per truck; totals, tax, freight and ledger include every commodity (database trial + 48 tests pass)
+- [ ] Click through a two-commodity deal in the signed-in app — waits for the first account to be created
+- [x] Reports and the dashboard's by-commodity table count every commodity line of mixed deals (freight shared by weight; each expense by the commodities and value/quantity basis chosen on it)
+- [x] Expense entry asks which commodities share the expense (All or selected) and whether to split by value or quantity (54 tests pass)
+- [ ] Click through the Shared by choice on a two-commodity deal in the signed-in app — waits for the first account to be created
+- [x] Sample data covers every feature (mixed-commodity deal, bags with GST, parameters, shared expenses, direct payments, cancelled and draft entries); trial load + removal passes (db/tests/sample_data.sql)
+- [x] Trucks arranged by the seller or buyer are saved as details only (no freight, no transporter dues)
+- [x] Payment reminders in the top-bar bell with automatic alerts set in Settings; trucks switch to In transit when the seller's quantity is entered; sample data adds example reminders
+- [ ] Click through the reminder bell and the automatic In transit status in the signed-in app — waits for the first account to be created
+- [x] e-Way Bill file per truck (Transportation tab) with our business details in Settings and PIN code on parties (database trial + 84 tests pass)
+- [ ] Upload a real e-Way Bill file on the government portal to confirm it is accepted — waits on the owner (needs their portal login)
+- [x] Daily Daybook page (cash/bank opening-in-out-closing, money received/paid, direct payments, trucks loaded/delivered, print) — checked with example figures; real-day check waits on real entries
+- [ ] Deals search by vehicle, LR and invoice number
+- [ ] Transfers between our own cash and bank accounts (contra)
+- [x] Tax Invoice WhatsApp button with buyer mobile and contact-choice fallback; message only, no PDF attachment
+- [ ] Ready-to-send WhatsApp messages for statement, receipt and dispatch — held outside the current invoice-only request
